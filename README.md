@@ -1,8 +1,12 @@
-# 星港牌客 STARPOKER · 2.6.0 星际航线
+# 星港牌客 STARPOKER · 2.7.0 星际航线与商店
 
-[打开试玩](https://bisoubisou0905.github.io/starpoker-expansion/?v=2.6.0) · [星球演出预览](https://bisoubisou0905.github.io/starpoker-expansion/planets.html?v=2.6.0) · [道具图鉴](https://bisoubisou0905.github.io/starpoker-expansion/guide.html?v=2.6.0#shop) · [规则与牌表](https://bisoubisou0905.github.io/starpoker-expansion/guide.html?v=2.6.0)
+[打开试玩](https://bisoubisou0905.github.io/starpoker-expansion/?v=2.7.0) · [星球演出预览](https://bisoubisou0905.github.io/starpoker-expansion/planets.html?v=2.7.0) · [道具图鉴](https://bisoubisou0905.github.io/starpoker-expansion/guide.html?v=2.7.0#shop) · [规则与牌表](https://bisoubisou0905.github.io/starpoker-expansion/guide.html?v=2.7.0)
 
-三位玩家抢三颗胜星。每小局共赴一颗星球，第一轮保密，第二轮收到线索，第三轮抵达。点牌桌左上角的航线标记可以回看规则。若提前收官，仍按标准规则比牌。
+三位玩家抢三颗胜星。每小局共赴一颗星球，第一轮保密，第二轮收到线索，第三轮抵达。点顶部航线栏可以回看规则。若提前收官，仍按标准规则比牌。
+
+大厅的「星球预览」可以回放三颗星的抵达演出。「道具图鉴」收录全部 15 件商品。牌桌顶部的航线栏合并了局数、轮次和星球状态。头像旁常显胜星与金币，轻点头像可查本场已解锁的道具，长按看搭档技能。
+
+竖屏和桌面可同时查看常驻与轮换两排商品。较矮的横屏可以切换货架。点手牌旁的店铺图标开店，点回牌桌就收起。
 
 | 目的地 | 本局规则 |
 | --- | --- |
@@ -45,4 +49,4 @@
 
 常驻道具每件 1 金币，库存不限量。金币与已解锁能力随整场抢三保留，大换手、镜子、打烊、旋转寿司和马桶搋子按次付款。对手行动时商店保持展开，当前货架实时更新。购买时全桌可看到道具名称与花费。
 
-「指向」标签显示在卡牌、道具和搭档技能的详情里。已有单人存档可以继续，下一小局启用航线和新货库。好友联机请全员刷新到 2.6.0 后重新开房。
+「指向」标签显示在卡牌、道具和搭档技能的详情里。已有单人存档可以继续。好友联机沿用 2.6 版房间协议，全员打开 2.7.0 即可看到新版界面。
